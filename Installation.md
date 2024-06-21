@@ -28,6 +28,7 @@ sudo ./install.sh
 ```
 
 ## Start NTOJ
+
 ```
 cd your_install_dir/ntoj
 sudo ./runserver.sh # You can use tmux or similar tools
