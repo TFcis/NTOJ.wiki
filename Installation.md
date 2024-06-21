@@ -1,32 +1,37 @@
 ## Download
+
 `git clone https://github.com/Tfcis/NTOJ`
 
-## 安裝參數設定
-請新增`scripts/.env`  
-範例在`scripts/.env.example`  
+## Installation Configuration
+
+Please create a `.env` file in the `scripts` directory.  
+Refer to the example file at `scripts/.env.example`.
+The `.env` file should look like this:
 ```bash
-INSTALL_DIR=/srv # 安裝位置
+INSTALL_DIR=/srv # Installation directory
 DB_NAME=ntoj
 DB_USERNAME=ntoj
 DB_PASSWORD=DB_PASSWORD
 UNLOCK_PASSWORD=UNLOCK_PASSWORD
-# 管理員帳號
+# Admin account details
 ADMIN_NAME=admin 
 ADMIN_MAIL=admin@admin
 ADMIN_PASSWORD=admin1234
 ```
 
-## 安裝
+## Installation
+
 ```bash
 cd scripts
-# 設定參數
+# Set parameters
 sudo ./install.sh
 ```
 
-## 啟動NTOJ
+## Start NTOJ
 ```
 cd your_install_dir/ntoj
-sudo ./runserver.sh # 可以用tmux之類的
+sudo ./runserver.sh # You can use tmux or similar tools
 ```
 
-PORT預設為8080，可以自行修改ntoj.conf(`/etc/nginx/conf.d/ntoj.conf`)或設定Web Proxy
+The default port is set to 8080. You can modify the port settings in `ntoj.conf`(`/etc/nginx/conf.d/ntoj.conf`)
+ or configure a Web Proxy.
