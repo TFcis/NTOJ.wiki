@@ -12,7 +12,7 @@ sudo ./runserver.sh  # sudo bash runserver.sh
 JUDGE_SERVER_LIST = [
     {
         'name': 'judge-1',
-        'url': 'ws://your-judge-ip/judge'
+        'url': 'ws://your-judge-ip:2502/judge'
     }
 ]
 ```
