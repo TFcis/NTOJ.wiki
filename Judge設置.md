@@ -1,7 +1,11 @@
-TOJ目前使用的Judge是[HypeX](https://github.com/tobiichi3227/judge)  
-安裝操作請參考該Repository  
-
-如果Judge跑在Docker，Special Judge會無法使用，建議直接安裝  
+TOJ目前使用的Judge是[NTOJ-Judge](https://github.com/tobiichi3227/NTOJ-Judge)  
+# 安裝  
+```bash
+git clone https://github.com/tobiichi3227/NTOJ-Judge
+sudo pip install tornado cffi
+cd NTOJ-Judge/src
+sudo ./runserver.sh  # sudo bash runserver.sh
+```
 
 設置完後，請在`config.py`中的加入Judge Server
 ```py
