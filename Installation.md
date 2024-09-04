@@ -25,14 +25,14 @@ SITE_TITLE="TOJ"
 ```bash
 cd scripts
 # Set parameters
-sudo ./install.sh
+./install.sh
 ```
 
 ## Start NTOJ
 
 ```
 cd your_install_dir/ntoj
-sudo ./runserver.sh # You can use tmux or similar tools
+./runserver.sh # You can use tmux or similar tools
 ```
 
 The default port is set to 8080. You can modify the port settings in `ntoj.conf`(`/etc/nginx/conf.d/ntoj.conf`)
