@@ -16,7 +16,7 @@ UNLOCK_PASSWORD=UNLOCK_PASSWORD
 # Admin account details
 ADMIN_NAME=admin 
 ADMIN_MAIL=admin@admin
-ADMIN_PASSWORD=admin1234
+ADMIN_PASSWORD=admin1234  # The password must be more than eight characters long and include both letters (in any case) and numbers.
 SITE_TITLE="TOJ"
 ```
 
