@@ -10,6 +10,7 @@
 
 ## Env Configuration
 NTOJ will store some permanent data in /srv/ntoj like database, cache, problem, challenge code.
+
 If you want to change this folder, please modify docker-compose.yml
 
 ```bash
