@@ -9,4 +9,4 @@ Upgrading Dockerized NTOJ is very simple:
 
 1. cd /your/install/path
 2. stop service
-3. ./upgrade.py
+3. `./upgrade.py`
