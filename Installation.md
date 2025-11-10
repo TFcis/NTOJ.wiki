@@ -39,6 +39,7 @@ location /oj {
 ```
 
 ## Installation Script
+This script is tested on Ubuntu 22.04 LTS, 24.04 LTS and Debian 12.
 ### Installation Configuration
 Please create a `.env` file in the `scripts` directory.  
 Refer to the example file at `scripts/.env.example`.
