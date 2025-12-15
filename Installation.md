@@ -9,9 +9,9 @@
 3. `docker compose up -d` and enjoy TOJ on port 5500.
 
 ## Env Configuration
-NTOJ will store some permanent data in /srv/ntoj like database, cache, problem, challenge code.
+NTOJ will store some permanent data in `/srv/ntoj` like database, cache, problem, challenge code.
 
-If you want to change this folder, please modify docker-compose.yml
+**If you want to change this folder, please modify docker-compose.yml**
 
 ```bash
 DB_PASSWORD=DB_PASSWORD
