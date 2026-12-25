@@ -62,6 +62,7 @@ ADMIN_NAME=admin
 ADMIN_MAIL=admin@admin
 ADMIN_PASSWORD=admin1234 # The password must be more than eight characters long and include both letters (in any case) and numbers.
 SITE_TITLE="TOJ"
+SITE_DESC="臺南一中資訊社自架的 OJ，主要包含高一排名賽、臺南一中校內賽、寒暑訓練習賽等題目，還會不定時舉辦比賽"
 TIMEDELTA=8
 BASE_URL="/"
 ```
